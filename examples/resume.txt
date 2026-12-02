@@ -1,0 +1,22 @@
+Alex Morgan
+Senior Software Engineer
+
+SUMMARY
+Full stack engineer with 7 years building web platforms with React, Next.js, Node.js and
+TypeScript. Shipped LLM features in production and led a team of 5 engineers.
+
+EXPERIENCE
+Senior Software Engineer, Acme Rentals (2021 - present)
+- Built a Next.js + Node.js booking platform serving 2M monthly users.
+- Designed REST APIs and GraphQL gateway on AWS with Docker and GitHub Actions CI/CD.
+- Added an LLM-powered support assistant using the OpenAI API and prompt engineering,
+  cutting support tickets by 30%.
+- Led a team of 5 engineers, mentoring two juniors to mid-level.
+
+Software Engineer, Shopline (2018 - 2021)
+- Built React and Redux storefronts and a MongoDB + Redis product catalog.
+- Wrote Jest and Playwright tests, raising coverage from 40% to 85%.
+
+SKILLS
+TypeScript, JavaScript, React, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, Redis,
+AWS, Docker, GitHub Actions, OpenAI API, LLMs, Agile

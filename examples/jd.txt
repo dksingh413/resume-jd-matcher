@@ -1,0 +1,18 @@
+Senior Full Stack Engineer (AI Products)
+
+We are looking for a senior engineer to build AI features into our SaaS platform.
+
+What you will do
+- Build product features with React, Next.js and TypeScript on the frontend and Python
+  (FastAPI) and Node.js services on the backend.
+- Design retrieval augmented generation (RAG) pipelines with a vector database (pgvector)
+  and LLMs.
+- Build AI agents with tool calling and evaluate prompt quality.
+- Own services on AWS with Docker, Kubernetes and CI/CD.
+
+Requirements
+- 5+ years of full stack experience.
+- Strong TypeScript, React and Python.
+- Hands-on experience with LLMs, RAG and prompt engineering.
+- PostgreSQL and Redis.
+- Mentoring engineers and working in an Agile team.
