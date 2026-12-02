@@ -4,6 +4,8 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+![Resume ↔ JD Matcher](docs/cover.jpg)
+
 Score a resume against a job description, see exactly which skills and terms are missing, and
 get rewrite suggestions from a **local LLM**. It runs for free on your own machine with
 [Ollama](https://ollama.com), and it still works with no model at all.
